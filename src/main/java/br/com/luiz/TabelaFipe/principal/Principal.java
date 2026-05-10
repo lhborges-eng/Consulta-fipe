@@ -57,12 +57,12 @@ public class Principal {
                 .sorted(Comparator.comparing(Dados::codigo))
                 .forEach(System.out::println);
 
-        System.out.println("\nDigite o nome do carro a ser buscado:");
+        System.out.println("\nDigite o nome do veiculo a ser buscado:");
         var nomeVeiculo = scanner.nextLine();
         List<Dados> modelosFiltrados = modeloLista.modelos().stream()
                 .filter(m -> m.nome().toLowerCase().contains(nomeVeiculo.toLowerCase()))
                 .collect(Collectors.toList());
-        System.out.println("\nModelos Filtraos");
+        System.out.println("\nModelos Filtrados");
         modelosFiltrados.forEach(System.out::println);
 
         System.out.println("Digite o código do modelo do veículo:");
